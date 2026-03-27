@@ -65,13 +65,13 @@ export function BlogCard({ post }: BlogCardProps) {
 
           <View className="flex-row items-center justify-between border-t border-zinc-800 pt-4">
             <View className="flex-row items-center">
-              <User size={14} color="#f5f0e8" opacity={0.5} />
+              <User size={14} color="#f5f0e8" style={{ opacity: 0.5 }} />
               <Text className="text-foreground/50 text-xs ml-1.5 font-medium">
                 {post.author}
               </Text>
             </View>
             <View className="flex-row items-center">
-              <Calendar size={14} color="#f5f0e8" opacity={0.5} />
+              <Calendar size={14} color="#f5f0e8" style={{ opacity: 0.5 }} />
               <Text className="text-foreground/50 text-xs ml-1.5 font-medium">
                 {post.date}
               </Text>

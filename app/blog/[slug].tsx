@@ -93,13 +93,13 @@ export default function PostDetailScreen() {
 
             <View className="flex-row items-center border-t border-white/20 pt-4">
               <View className="flex-row items-center mr-6">
-                <User size={16} color="#fff" opacity={0.7} />
+                <User size={16} color="#fff" style={{ opacity: 0.7 }} />
                 <Text className="text-white/80 text-xs ml-2 font-semibold">
                   {post.author}
                 </Text>
               </View>
               <View className="flex-row items-center">
-                <Calendar size={16} color="#fff" opacity={0.7} />
+                <Calendar size={16} color="#fff" style={{ opacity: 0.7 }} />
                 <Text className="text-white/80 text-xs ml-2 font-semibold">
                   {post.date}
                 </Text>

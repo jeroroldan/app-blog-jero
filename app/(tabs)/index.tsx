@@ -32,7 +32,7 @@ export default function HomeScreen() {
         </View>
 
         <View className="flex-row items-center bg-zinc-900 border border-zinc-800 rounded-2xl px-4 py-3.5 mb-8">
-          <Search size={20} color="#f5f0e8" opacity={0.4} />
+          <Search size={20} color="#f5f0e8" style={{ opacity: 0.4 }} />
           <TextInput
             placeholder="Buscar por título o etiqueta..."
             placeholderTextColor="#f5f0e840"
